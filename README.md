@@ -4,8 +4,6 @@ In any modern Security Operations Center (**SOC**), alerts are the heartbeat of 
 
 This room focuses on how **SOC L1 analysts** perform alert triage, prioritise incidents, and distinguish between legitimate threats and harmless noise using a SIEM dashboard. 🚨
 
-Lab Link: [https://tryhackme.com/room/socl1alerttriage/](https://tryhackme.com/room/socl1alerttriage/) 
-
 ---
 
 # Task 1 — Introduction
@@ -232,10 +230,6 @@ During investigation, surrounding activity indicated the behaviour was linked to
 
 The final flag received:
 
-```text
-THM{looks_like_lots_of_zoom_meetings}
-```
-
 This highlights an important SOC lesson:
 Large network traffic does not always equal malicious exfiltration. Context matters. 📊
 
@@ -250,10 +244,6 @@ The second alert involved suspicious phishing-related behaviour.
 The investigation confirmed the user interacted with a malicious phishing attempt, making this a legitimate security concern.
 
 Final flag:
-
-```text
-THM{how_could_this_user_fall_for_it?}
-```
 
 Phishing remains one of the most successful attack vectors because users can still fall victim even with security awareness training.
 
@@ -270,10 +260,6 @@ At first glance, downloads or connections to GitHub may appear risky because att
 The investigation concluded the activity was legitimate developer behaviour.
 
 Final flag:
-
-```text
-THM{should_we_allow_github_for_devs?}
-```
 
 This demonstrates another key SOC challenge:
 Developer activity frequently overlaps with attacker tradecraft, increasing false positives. 💻
